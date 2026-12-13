@@ -13,7 +13,7 @@ APP_NAME = "CourseMatch OrMin"
 MODEL_FILE, SCHOOL_FILE, IMPORTANCE_FILE, INFO_FILE = "course_model.joblib", "schools.csv", "feature_importance.json", "model_info.json"
 GROUP_MAP_FILE = "group_map.json"
 # If the blue text boxes ever look wrong in your browser, set this to False for a simpler look.
-INPUT_STYLE_BLUE = True
+INPUT_STYLE_BLUE = False
 
 NAVY, SLATE, TAN, BEIGE, PAPER = "#12214F", "#3D5080", "#BDB5A3", "#E6E1CC", "#F5F3EE"
 
