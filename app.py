@@ -60,9 +60,23 @@ __INPUTS__
 </style>
 """
 INPUT_CSS = """
-div[data-baseweb="select"], div[data-baseweb="select"] > div, div[data-baseweb="input"], div[data-baseweb="input"] > div { background-color: __SLATE__ !important; border-radius: 10px !important; }
-div[data-baseweb="select"] *, div[data-baseweb="input"] *, div[data-testid="stNumberInput"] button { color: #fff !important; -webkit-text-fill-color: #fff !important; }
-div[data-baseweb="select"] svg, div[data-testid="stNumberInput"] svg { fill: #fff !important; }
+div[data-testid="stSelectbox"] div[data-baseweb="select"],
+div[data-testid="stSelectbox"] div[data-baseweb="select"] > div,
+div[data-testid="stSelectbox"] div[data-baseweb="select"] > div > div,
+div[data-testid="stNumberInputContainer"],
+div[data-testid="stNumberInputContainer"] > div,
+div[data-testid="stNumberInputContainer"] input,
+div[data-baseweb="input"], div[data-baseweb="base-input"], div[data-baseweb="input"] input {
+    background-color: #FFFFFF !important;
+}
+div[data-testid="stSelectbox"] div[data-baseweb="select"] > div,
+div[data-testid="stNumberInputContainer"],
+div[data-baseweb="input"] {
+    border: 1px solid __TAN__ !important; border-radius: 10px !important;
+}
+div[data-baseweb="select"] *, div[data-baseweb="input"] input { color: __NAVY__ !important; -webkit-text-fill-color: __NAVY__ !important; }
+div[data-testid="stNumberInput"] button { background-color: #FFFFFF !important; color: __NAVY__ !important; }
+div[data-baseweb="select"] svg, div[data-testid="stNumberInput"] svg { fill: __NAVY__ !important; }
 """
 css = CSS.replace("__INPUTS__", INPUT_CSS if INPUT_STYLE_BLUE else "")
 for k, v in {"__NAVY__": NAVY, "__SLATE__": SLATE, "__TAN__": TAN, "__BEIGE__": BEIGE, "__PAPER__": PAPER}.items():
